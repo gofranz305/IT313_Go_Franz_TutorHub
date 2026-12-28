@@ -13,7 +13,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.student.tutorhub",
+      "bundleIdentifier": "com.go.tutorhub",
       "infoPlist": {
         "NSCameraUsageDescription": "TutorHub uses the camera when you choose to take a profile photo.",
         "NSPhotoLibraryUsageDescription": "TutorHub accesses your photo library when you pick a profile photo.",
@@ -21,7 +21,7 @@
       }
     },
     "android": {
-      "package": "com.student.tutorhub",
+      "package": "com.go.tutorhub",
       "adaptiveIcon": {
         "backgroundColor": "#0F172A",
         "foregroundImage": "./assets/android-icon-foreground.png",

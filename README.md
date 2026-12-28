@@ -4,11 +4,9 @@ A React Native (Expo) campus peer tutoring app where students sign in, browse an
 
 ## Screenshots
 
-> Add screenshots from your emulator or Android phone before final submission (at least 4 screens).
-
-| Login | Sessions | Session Details | Book Session |
-| --- | --- | --- | --- |
-| `docs/screenshots/login.png` | `docs/screenshots/sessions.png` | `docs/screenshots/details.png` | `docs/screenshots/book.png` |
+| Login | Create Account | Sessions | Session Details | Profile (Dark Mode) |
+| --- | --- | --- | --- | --- |
+| ![Login](docs/screenshots/login.jpg) | ![Create Account](docs/screenshots/register.jpg) | ![Sessions](docs/screenshots/sessions.jpg) | ![Session Details](docs/screenshots/details.jpg) | ![Profile Dark Mode](docs/screenshots/profile-dark.jpg) |
 
 ## Features
 
@@ -92,5 +90,7 @@ npm test
 ## Preview Build
 
 - EAS profile: `preview` (Android APK in `eas.json`)
-- Android package: `com.student.tutorhub` (update `app.json` with your surname before building)
-- Build link: `<paste your EAS preview build URL here after running eas build --platform android --profile preview>`
+- Android package: `com.go.tutorhub`
+- Build link: https://expo.dev/accounts/gofranz305/projects/tutorhub/builds/e84ed8a2-a929-4028-a2ba-123d712016d2
+
+![Installed TutorHub App Icon](docs/screenshots/installed-app.jpg)
